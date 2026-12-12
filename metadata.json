@@ -1,0 +1,8 @@
+{
+  "name": "  Dragon Craft indev",
+  "description": "Tame vibrant dragons and explore an expansive blocky world in this immersive 3D texture-based adventure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
